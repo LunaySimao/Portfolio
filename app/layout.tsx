@@ -8,9 +8,35 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-export const metadata: Metadata = {
-  title: "Lunay Simão | Senior Software Engineer",
-  description: "Enterprise Financial Backend Engineer & Full Stack Developer",
+export const metadata = {
+  title: "Lunay Simão | Backend & Full Stack Engineer",
+  description:
+    "Backend and Full Stack Engineer specialised in financial systems, payment infrastructures and scalable enterprise platforms. Experienced in Java, Spring Boot, PostgreSQL and distributed systems.",
+  keywords: [
+    "Lunay Simão",
+    "Backend Engineer",
+    "Java Developer",
+    "Spring Boot",
+    "Full Stack Engineer",
+    "Financial Systems",
+    "Payment Systems",
+    "Software Engineer Portugal",
+  ],
+  authors: [{ name: "Lunay Simão" }],
+  creator: "Lunay Simão",
+  openGraph: {
+    title: "Lunay Simão | Backend & Full Stack Engineer",
+    description:
+      "Engineer specialised in financial systems, payment infrastructures and enterprise platforms.",
+    url: "https://lunay-portfolio.vercel.app",
+    siteName: "Lunay Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
